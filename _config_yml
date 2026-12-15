@@ -1,1 +1,31 @@
 
+# Informations générales du portfolio
+title: "Nafissatou Gassama | Portfolio Data Science"
+
+description: >-
+  Portfolio de Nafissatou Gassama, spécialisée en modélisation statistique,
+  analyse de données et Machine Learning.
+
+author: "Nafissatou Gassama"
+
+# Configuration du thème
+theme: minima
+
+# Langue du site
+lang: fr
+
+# Paramètres d'affichage
+show_excerpts: true
+
+# Plugins compatibles GitHub Pages
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Réseaux et profils
+github_username: Nafina19
+
+# Configuration Markdown
+markdown: kramdown
+highlighter: rouge
+
