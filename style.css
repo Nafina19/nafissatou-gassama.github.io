@@ -603,3 +603,46 @@ footer a {
     }
 }
 
+/* Harmonisation des boutons de la page contact */
+
+.contact-page .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 15px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.contact-page .btn-primary {
+    background-color: var(--turquoise);
+    color: var(--white);
+    border: 2px solid var(--turquoise);
+}
+
+.contact-page .btn-primary:hover {
+    background-color: var(--blue);
+    border-color: var(--blue);
+    color: var(--white);
+    transform: translateY(-2px);
+}
+
+.contact-page .btn-outline {
+    background-color: transparent;
+    color: var(--turquoise);
+    border: 2px solid var(--turquoise);
+}
+
+.contact-page .btn-outline:hover {
+    background-color: var(--turquoise);
+    color: var(--white);
+}
+
+.contact-page .contact-submit {
+    width: 100%;
+    margin-top: 10px;
+}
