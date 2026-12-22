@@ -646,3 +646,8 @@ footer a {
     width: 100%;
     margin-top: 10px;
 }
+
+/* Centrer le bouton "Me contacter" en bas de l'accueil */
+.contact .hero-buttons {
+    justify-content: center;
+}
